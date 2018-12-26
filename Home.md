@@ -9,9 +9,11 @@ Here is my very first document line to explain my self to remind me what I have 
 Hope i won't forget you in future
 
 # AngularJS
-  - The very first version of AngularJS. Yes I start to learn AngularJS before learning a new version of it 
+  - The very first version of AngularJS. Yes i start learn AngularJS before learn new version of it 
 ##  How to pass data from one to another controller($rootScope or service ?)
-This is the example code for pass data between 2 controllers by $rootScope
+This is the example code for pass data between 2 controller by $rootScope
+
+The 1st controller
 ```sh
     function _controllerName($rootScope, $scope){
         $scope.onClickFunctionName = function(parameter){
@@ -23,4 +25,16 @@ This is the example code for pass data between 2 controllers by $rootScope
         }
     }
 ```
+The 2nd Controller
+```sh
+function _2ndController($scope, $http) {
+	$scope.$on('nameOfBroadCast',function(event, args){
+		var anyThing = args.any;
+		console.log(anyThing);
+	});
+	}
+```
+
+
 Shared Service ? Nah may be next time :)
+
